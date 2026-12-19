@@ -25,9 +25,9 @@ Traditional customer-support systems can involve long waiting times, repetitive 
 
 The challenge is to develop an intelligent customer-support solution using Generative AI that can understand customer questions and provide relevant, context-aware responses.
 
-## 💡 Our Solution – NeuroNex
+## 💡 Solution 
 
-NeuroNex is a Generative AI-powered Banking Customer-Support Copilot designed to simplify access to banking information.
+Generative AI-powered Banking Customer-Support Copilot designed to simplify access to banking information.
 
 It combines Machine Learning-based intent classification, Retrieval-Augmented Generation (RAG), and a Groq-powered Large Language Model to process customer questions and generate relevant answers using available banking documents.
 
